@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Photography Gallery</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container">
+            <h1>Travel Photography</h1>
+            <p>A collection of moments captured from adventures around the world. 🌍</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section id="gallery" class="gallery-section">
+            <h2>Our Gallery</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/eiffel tower.jpg" alt="Eiffel Tower in Paris">
+                    <div class="overlay"><span>Paris, France</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1539037116277-4db20889f2d4?q=80&w=2070&auto=format&fit=crop" alt="Streets of Tokyo at night">
+                    <div class="overlay"><span>Tokyo, Japan</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1519999482648-25049ddd37b1?q=80&w=2070&auto=format&fit=crop" alt="Colosseum in Rome">
+                    <div class="overlay"><span>Rome, Italy</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/pyramids of giza.jpg" alt="Pyramids of Giza">
+                    <div class="overlay"><span>Giza, Egypt</span></div>
+                </div>
+                 <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1528181304800-259b08848526?q=80&w=2070&auto=format&fit=crop" alt="Mountain landscape in New Zealand">
+                    <div class="overlay"><span>Fiordland, NZ</span></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/Machu Picchu, Peru.jpg" alt="Machu Picchu in Peru">
+                    <div class="overlay"><span>Machu Picchu, Peru</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <h2>About the Creator</h2>
+            <p>I'm an amateur photographer with a passion for travel. This gallery is a visual diary of my journeys, capturing the essence of the places I've been fortunate enough to visit. My goal is to inspire others to explore and appreciate the beauty of our world.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <h3>Get in Touch</h3>
+            <p>Follow my adventures on social media!</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/mr_raghu_418_/?hl=en" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.facebook.com/people/Surada-Raghavendra/pfbid04ZA9ZHYhVh6VBKxJLGGEhdruX3JCYBAcrCT7eJL8k5Fajv5nwaLf7pVQFy1jK3c7l/" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="lightbox-modal" class="lightbox">
+        <span class="close-button">&times;</span>
+        <img class="lightbox-content" id="lightbox-image">
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
